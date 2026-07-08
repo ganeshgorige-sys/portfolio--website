@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me | Ganesh</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+    <div class="background-orb orb-three"></div>
+
+    <header class="topbar">
+      <a class="logo" href="index.html">Ganesh</a>
+      <div class="nav-group">
+        <nav class="nav-links">
+          <a href="about.html">About Me</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <a class="btn small" href="index.html#contact">Work With Me</a>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-card reveal">
+        <p class="eyebrow">About Me</p>
+        <h1>I create websites that feel personal, modern, and meaningful.</h1>
+        <p class="description">
+          Hi! I'm Ganesh, a web development enthusiast who enjoys turning ideas into interactive websites. I love learning new technologies, solving problems, and building projects that strengthen my skills as a developer.
+        </p>
+        <div class="contact-actions">
+          <a class="btn primary" href="index.html#contact">Let’s Connect</a>
+          <a class="btn secondary" href="mailto:ganeshgorige51@gmail.com">Email Me</a>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const revealItems = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+      revealItems.forEach((item) => observer.observe(item));
+    </script>
+  </body>
+</html>

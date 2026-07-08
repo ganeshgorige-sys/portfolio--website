@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ganesh | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+    <div class="background-orb orb-three"></div>
+
+    <header class="topbar">
+      <a class="logo" href="#home">Ganesh</a>
+      <div class="nav-group">
+        <nav class="nav-links">
+          <a href="about.html">About Me</a>
+          <a href="#vision">My Vision</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn small" href="#contact">Work With Me</a>
+      </div>
+    </header>
+
+    <main class="hero" id="home">
+      <section class="hero-content reveal">
+        <p class="eyebrow">Hi, I’m Ganesh</p>
+        <h1>
+          I build <span class="highlight">modern websites</span> that feel personal
+        </h1>
+        <p class="description">
+          I’m Ganesh Gorige, a web developer focused on creating clean,
+          responsive, and visually engaging websites that help ideas come alive
+          online. Grow your business with me through websites that look great,
+          perform well, and turn visitors into customers.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Let’s Talk</a>
+          <a class="btn secondary" href="https://www.youtube.com/channel/UCARyfnrmzYBF7G8p5LskUTw" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+
+        <ul class="skills">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>UI Design</li>
+        </ul>
+      </section>
+    </main>
+
+    <section class="marquee-section reveal">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>UI/UX</span>
+          <span>Frontend</span>
+          <span>Animation</span>
+          <span>Accessibility</span>
+          <span>Performance</span>
+          <span>Modern Web</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>UI/UX</span>
+          <span>Frontend</span>
+          <span>Animation</span>
+          <span>Accessibility</span>
+          <span>Performance</span>
+          <span>Modern Web</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="vision-box reveal">
+        <h2>Our Happy Clients</h2>
+        <blockquote>
+          “Working with Ganesh was a smooth and enjoyable experience. He was attentive to feedback, communicated clearly, and delivered a clean, responsive website. I appreciated his dedication to quality and willingness to refine the project until it met expectations. I would be happy to work with him again.”
+        </blockquote>
+        <p class="client-name">— Abhuday Bekkam</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="vision-box reveal">
+        <h2>About Me</h2>
+        <p>
+          I’m a web developer who enjoys building thoughtful, modern websites that
+          are simple to use and visually striking. I focus on creating experiences
+          that feel polished, fast, and meaningful for every visitor.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="vision">
+      <div class="vision-box reveal">
+        <h2>My Vision</h2>
+        <p>
+          I believe great websites should feel effortless, meaningful, and memorable.
+          My goal is to turn ideas into digital experiences that are both beautiful
+          and functional for real people.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2 class="reveal">What I Do</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <h3>Portfolio Sites</h3>
+          <p>Unique personal websites that highlight your story and skills.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Business Pages</h3>
+          <p>Professional landing pages built to attract and engage visitors.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Modern UI</h3>
+          <p>Clean layouts and smooth design details that make your website stand out.</p>
+        </article>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <h3>Dummy Project One</h3>
+          <p>A sleek landing page for a creative startup.</p>
+          <a href="#" class="text-link">View Project</a>
+        </article>
+        <article class="project-card reveal">
+          <h3>Dummy Project Two</h3>
+          <p>An elegant business website with strong branding.</p>
+          <a href="#" class="text-link">View Project</a>
+        </article>
+        <article class="project-card reveal">
+          <h3>Dummy Project Three</h3>
+          <p>A personal portfolio experience with modern interactions.</p>
+          <a href="#" class="text-link">View Project</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2 class="reveal">Grow your business with me</h2>
+      <p class="reveal">If you want a modern website that feels personal and professional, I’d love to help.</p>
+      <div class="contact-actions reveal">
+        <a class="btn primary" href="mailto:ganeshgorige51@gmail.com">Email Me</a>
+        <a class="btn secondary" href="tel:+917013618113">Call Me</a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="learning-note">
+      <div class="vision-box small-note">
+        <h2>Learning in Progress 🚀</h2>
+        <p>This portfolio showcases my learning journey. Some projects and testimonials are sample content created for demonstration and practice.</p>
+      </div>
+    </section>
+
+    <script>
+      const revealItems = document.querySelectorAll('.reveal');
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      revealItems.forEach((item) => observer.observe(item));
+    </script>
+  </body>
+</html>
